@@ -7,7 +7,7 @@ export default function Header() {
   return (
     <header className="border-b border-foreground/20">
       <nav aria-label="Main navigation" className="flex flex-wrap items-center justify-between
-        gap-x-4 gap-y-2 px-4 py-4 sm:px-8 lg:px-32">
+        gap-x-4 gap-y-2 px-4 py-4 sm:px-8 lg:px-32 font-serif">
         <Link href="/" className="text-xl font-bold">
           Hadi Khir
         </Link>

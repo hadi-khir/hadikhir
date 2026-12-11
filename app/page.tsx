@@ -14,7 +14,7 @@ export default function Home() {
         loading="eager"
         className="m-4 h-40 w-40 rounded-full object-cover object-center"
       />
-      <h1 className="text-xl font-bold">Hey, I'm Hadi!</h1>
+      <h1 className="font-serif text-xl font-bold">Hey, I'm Hadi!</h1>
       <hr className="w-48 border-foreground/20" />
       {renderLinks()}
     </main>
@@ -30,7 +30,7 @@ function renderLinks() {
         key={link.label}
         href={link.href}
         {...link.newTab && { target: "_blank", rel: "noopener noreferrer" }}
-        className="rounded-md px-2 py-1 text-foreground/80 transition-colors hover:bg-foreground/10 hover:text-foreground focus-visible:outline-2 focus-visible:outline-foreground"
+        className="font-serif rounded-md px-2 py-1 text-foreground/80 transition-colors hover:bg-foreground/10 hover:text-foreground focus-visible:outline-2 focus-visible:outline-foreground"
       >
         {link.label}
       </Link>

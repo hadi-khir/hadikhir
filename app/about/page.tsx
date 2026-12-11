@@ -15,14 +15,14 @@ export default function Page() {
           loading="eager"
           className="aspect-[4/5] w-full max-w-xs justify-self-center rounded-xl border border-foreground/20 object-cover"
         />
-        <div className="flex flex-col justify-center space-y-4 p-8 leading-relaxed">
+        <div className="font-serif text-lg flex flex-col justify-center space-y-4 p-8 leading-relaxed">
           <p>
             Hey there! I'm an engineer based in Canada, and I've worked on a wide
             range of projects, products, tools, and systems, from large
             enterprises to small startups. I love building things that make
             people's lives easier, working with teams that are passionate about
             what they do, and seeing an idea through end to end. Whatever I
-            build, I try to keep a human touch.
+            build, I try to keep a human touch. Check out my resume below if you're interested!
           </p>
           <p>
             Outside of tech, you can check out some of my{" "}
