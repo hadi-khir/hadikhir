@@ -11,11 +11,11 @@ export default function Header() {
         <Link href="/" className="text-xl font-bold">
           Hadi Khir
         </Link>
-        <ul className="flex gap-2">
+        <ul className="flex flex-wrap gap-2">
           {navLinks.map((link) => {
             return (
               <li key={link.label}>
-                <NavLink href={link.href}>
+                <NavLink href={link.href} newTab={link.newTab}>
                   {link.label}
                 </NavLink>
               </li>

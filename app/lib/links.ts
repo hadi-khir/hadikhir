@@ -4,7 +4,14 @@ export type SiteLink = {
   newTab?: boolean;
 }
 
+const twinsies: SiteLink = {
+  label: "twinsies",
+  href: "https://www.playtwinsies.com",
+  newTab: true,
+}
+
 export const links: SiteLink[] = [
+  twinsies,
   {
     label: "github",
     href: "https://github.com/hadi-khir",
@@ -48,4 +55,5 @@ export const navLinks: SiteLink[] = [
     href: "/photos",
     newTab: false,
   },
+  twinsies,
 ]
